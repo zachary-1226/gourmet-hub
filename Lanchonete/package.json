@@ -1,0 +1,11 @@
+{
+  "name": "gourmet-hub",
+  "version": "1.0.0",
+  "description": "A local food and burger ordering management system based on Django and SQLite.",
+  "main": "run_gourmet.py",
+  "scripts": {
+    "start": "python run_gourmet.py runserver"
+  },
+  "author": "Zachary",
+  "license": "Private"
+}
